@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CloudPulse — Plans & Pricing</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Sticky Navigation -->
+    <header class="navbar">
+      <div class="container nav-content">
+        <a href="#" class="logo">Cloud<span>Pulse</span></a>
+        <nav class="nav-links">
+          <a href="#pricing">Pricing</a>
+          <a href="#compare">Compare</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a href="#pricing" class="btn btn-sm">Get Started</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero & Pricing Section -->
+      <section id="pricing" class="hero-section">
+        <div class="container">
+          <div class="hero-header">
+            <span class="badge">Simple, transparent pricing</span>
+            <h1>Scale your workflow without limits</h1>
+            <p>
+              Start free for 14 days. Switch plans or cancel anytime with zero
+              hidden fees.
+            </p>
+          </div>
+
+          <!-- Pure CSS Toggle Switch -->
+          <input type="checkbox" id="billing-toggle" class="toggle-checkbox" />
+          <div class="toggle-wrapper">
+            <label for="billing-toggle" class="toggle-label">
+              <span class="label-monthly">Monthly</span>
+              <span class="toggle-pill"></span>
+              <span class="label-annual"
+                >Annual <small class="save-tag">Save 20%</small></span
+              >
+            </label>
+          </div>
+
+          <!-- 3-Tier Pricing Grid -->
+          <div class="pricing-grid">
+            <!-- Starter Tier -->
+            <article class="card">
+              <div class="card-header">
+                <h2>Starter</h2>
+                <p>For solo creators and side projects.</p>
+                <div class="price-box">
+                  <div class="price price-monthly">$12<span>/mo</span></div>
+                  <div class="price price-annual">$9<span>/mo</span></div>
+                </div>
+                <p class="billing-note">
+                  Billed <span class="note-monthly">monthly</span
+                  ><span class="note-annual">annually ($108/yr)</span>
+                </p>
+              </div>
+              <ul class="feature-list">
+                <li>Up to 3 active projects</li>
+                <li>10 GB cloud storage</li>
+                <li>Basic analytics dashboard</li>
+                <li>Community forum support</li>
+              </ul>
+              <a href="#" class="btn btn-outline">Start Free Trial</a>
+            </article>
+
+            <!-- Pro Tier (Featured) -->
+            <article class="card card-popular">
+              <div class="popular-badge">Most Popular</div>
+              <div class="card-header">
+                <h2>Pro</h2>
+                <p>For growing teams shipping fast.</p>
+                <div class="price-box">
+                  <div class="price price-monthly">$29<span>/mo</span></div>
+                  <div class="price price-annual">$23<span>/mo</span></div>
+                </div>
+                <p class="billing-note">
+                  Billed <span class="note-monthly">monthly</span
+                  ><span class="note-annual">annually ($276/yr)</span>
+                </p>
+              </div>
+              <ul class="feature-list">
+                <li>Unlimited active projects</li>
+                <li>100 GB cloud storage</li>
+                <li>Real-time team collaboration</li>
+                <li>Custom domains & SSL</li>
+                <li>Priority email support</li>
+              </ul>
+              <a href="#" class="btn btn-primary">Get Started with Pro</a>
+            </article>
+
+            <!-- Enterprise Tier -->
+            <article class="card">
+              <div class="card-header">
+                <h2>Business</h2>
+                <p>For organizations needing full control.</p>
+                <div class="price-box">
+                  <div class="price price-monthly">$79<span>/mo</span></div>
+                  <div class="price price-annual">$63<span>/mo</span></div>
+                </div>
+                <p class="billing-note">
+                  Billed <span class="note-monthly">monthly</span
+                  ><span class="note-annual">annually ($756/yr)</span>
+                </p>
+              </div>
+              <ul class="feature-list">
+                <li>Everything in Pro</li>
+                <li>1 TB cloud storage</li>
+                <li>SAML SSO & role permissions</li>
+                <li>Audit logs & 99.99% SLA</li>
+                <li>Dedicated account manager</li>
+              </ul>
+              <a href="#" class="btn btn-outline">Contact Sales</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature Comparison Table -->
+      <section id="compare" class="compare-section">
+        <div class="container">
+          <h2 class="section-title">Compare Plan Features</h2>
+          <div class="table-wrapper">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>Features</th>
+                  <th>Starter</th>
+                  <th class="highlight-col">Pro</th>
+                  <th>Business</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Team Members</td>
+                  <td>1 user</td>
+                  <td class="highlight-col">Up to 10</td>
+                  <td>Unlimited</td>
+                </tr>
+                <tr>
+                  <td>Storage Space</td>
+                  <td>10 GB</td>
+                  <td class="highlight-col">100 GB</td>
+                  <td>1 TB</td>
+                </tr>
+                <tr>
+                  <td>API Rate Limit</td>
+                  <td>1,000 req/day</td>
+                  <td class="highlight-col">50,000 req/day</td>
+                  <td>Unlimited</td>
+                </tr>
+                <tr>
+                  <td>Custom Domains</td>
+                  <td>—</td>
+                  <td class="highlight-col">✓</td>
+                  <td>✓</td>
+                </tr>
+                <tr>
+                  <td>SSO Authentication</td>
+                  <td>—</td>
+                  <td class="highlight-col">—</td>
+                  <td>✓</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pure CSS FAQ Accordion -->
+      <section id="faq" class="faq-section">
+        <div class="container faq-container">
+          <h2 class="section-title">Frequently Asked Questions</h2>
+
+          <details class="faq-item" open>
+            <summary>
+              Can I switch between monthly and annual billing later?
+            </summary>
+            <p>
+              Yes. You can upgrade to annual billing at any time from your
+              account settings, and any remaining balance from your current
+              month will be prorated automatically.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Do I need a credit card to start the 14-day trial?
+            </summary>
+            <p>
+              No credit card is required. You get full access to Pro features
+              during your trial and can choose a plan when you're ready.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              What happens to my data if I cancel my subscription?
+            </summary>
+            <p>
+              Your projects remain accessible in read-only mode for 30 days
+              after cancellation so you can export all your files safely.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 CloudPulse Inc. Built with pure HTML &amp; CSS.</p>
+      </div>
+    </footer>
+  </body>
+</html>
