@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>About me</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;500;700&family=Moul&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3ecdd; --paper:#fbf7ee; --ink:#2b1b12; --muted:#6e5a4a;
+  --accent:#d9731a; --gold:#b8881f; --line:#e0d3bb; --robe:#e2641b;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#140d08; --paper:#1f1510; --ink:#f5e9d6; --muted:#c3ac92;
+    --accent:#f08a2e; --gold:#e8b84a; --line:#3a2a1e; --robe:#f08a2e;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#140d08; --paper:#1f1510; --ink:#f5e9d6; --muted:#c3ac92;
+  --accent:#f08a2e; --gold:#e8b84a; --line:#3a2a1e; --robe:#f08a2e;
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Kantumruy Pro","Noto Sans Khmer","Khmer OS",system-ui,sans-serif;
+  font-size:17px; line-height:1.85;
+  background-image:radial-gradient(var(--line) 1px, transparent 1px);
+  background-size:22px 22px;
+}
+main{max-width:920px; margin:0 auto; padding:28px 18px 60px}
+
+/* hero */
+.hero{
+  position:relative; overflow:hidden; border-radius:22px;
+  background:#0b0805; color:#f7ecd9;
+  display:grid; grid-template-columns:minmax(0,300px) 1fr; align-items:end;
+  min-height:360px; border:1px solid var(--gold);
+}
+.hero img{width:100%; height:100%; min-height:360px; object-fit:cover; object-position:30% 10%; display:block}
+.hero-text{padding:32px 30px 36px; position:relative; z-index:2}
+.hero h1{font-family:"Moul","Kantumruy Pro",serif; font-weight:400; font-size:clamp(24px,4.6vw,40px); line-height:1.7; margin:0}
+.hero .sub{margin:6px 0 18px; color:#e9c978; font-size:19px}
+.hero .tags{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 20px; padding:0; list-style:none}
+.hero .tags li{border:1px solid #e9c97866; border-radius:999px; padding:0 14px; font-size:15px}
+.btn{
+  display:inline-block; background:var(--robe); color:#fff; text-decoration:none;
+  padding:8px 22px; border-radius:10px; font-weight:500; border:0; cursor:pointer;
+  font:inherit; font-weight:500; transition:transform .2s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent; border:1px solid #e9c978; color:#f7ecd9}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold); outline-offset:3px}
+
+/* golden sparkles - the one animated moment */
+.spark{position:absolute; inset:0; pointer-events:none; z-index:1}
+.spark i{
+  position:absolute; bottom:-10px; width:5px; height:5px; border-radius:50%;
+  background:#f6d36b; box-shadow:0 0 8px 2px #f6d36bcc; opacity:0;
+  animation:rise 7s linear infinite;
+}
+@keyframes rise{
+  0%{transform:translateY(0); opacity:0}
+  15%{opacity:1}
+  100%{transform:translateY(-380px); opacity:0}
+}
+
+/* paper sections */
+.grid{display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:20px}
+.card{
+  background:var(--paper); border:1px solid var(--line); border-radius:16px;
+  padding:22px 26px; box-shadow:0 6px 0 -3px var(--line);
+}
+.card.wide{grid-column:1/-1}
+h2{font-size:21px; margin:0 0 10px; color:var(--accent)}
+p{margin:0; max-width:70ch}
+dl{display:grid; grid-template-columns:max-content 1fr; gap:4px 22px; margin:0}
+dt{color:var(--muted)} dd{margin:0}
+.chips{display:flex; flex-wrap:wrap; gap:10px; padding:0; margin:0; list-style:none}
+.chips li{background:var(--bg); border:1px solid var(--line); border-radius:10px; padding:0 16px}
+
+/* CV timeline */
+.tl{list-style:none; margin:0; padding:0 0 0 22px; border-left:2px solid var(--gold)}
+.tl li{position:relative; margin-bottom:16px}
+.tl li::before{
+  content:""; position:absolute; left:-30px; top:11px; width:12px; height:12px;
+  border-radius:50%; background:var(--accent); border:2px solid var(--paper);
+}
+.tl b{display:block}
+.tl span{color:var(--muted)}
+footer{text-align:center; color:var(--muted); margin-top:30px; font-size:15px}
+
+@media (max-width:720px){
+  .hero{grid-template-columns:1fr}
+  .hero img{height:300px}
+  .grid{grid-template-columns:1fr}
+  dl{grid-template-columns:1fr; gap:0} dd{margin-bottom:8px}
+}
+@media (prefers-reduced-motion: reduce){ .spark{display:none} }
+@media print{
+  body{background:#fff; color:#000}
+  .btn,.spark{display:none}
+  .hero{background:#fff; color:#000; border-color:#999}
+  .card{box-shadow:none}
+}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <img src="profile.jpg" alt="រូបថតព្រះសង្ឃ សុន សុខនី">
+    <div class="hero-text">
+      <h1>សុន សុខនី</h1>
+      <p class="sub">ព្រះសង្ឃ និងអ្នករៀនជំនាញព័ត៌មានវិទ្យា (IT)</p>
+      <ul class="tags">
+        <li>អាយុ ២២ ឆ្នាំ</li>
+        <li>ក្រុងបាត់ដំបង</li>
+        <li>កូនច្បង</li>
+      </ul>
+      <a class="btn" href="https://www.facebook.com/share/14yY45HdaRC/?mibextid=wwXIfr" target="_blank" rel="noopener">ទំនាក់ទំនងតាម Facebook</a>
+      <button class="btn ghost" type="button" onclick="try{window.print()}catch(e){}">រក្សាទុកជា PDF</button>
+    </div>
+    <div class="spark" aria-hidden="true" id="spark"></div>
+  </header>
+
+  <div class="grid">
+    <section class="card wide">
+      <h2>អំពីខ្ញុំ</h2>
+      <p>ខ្ញុំជាព្រះសង្ឃដែលកំពុងសិក្សាជំនាញព័ត៌មានវិទ្យា។ ខ្ញុំជាកូនប្រុសច្បងក្នុងគ្រួសារ ដែលមានបងប្អូនបីនាក់ ហើយរស់នៅក្រុងបាត់ដំបង ខេត្តបាត់ដំបង។ ខ្ញុំចង់ប្រើចំណេះដឹងផ្នែកបច្ចេកវិទ្យា ដើម្បីជួយផ្សព្វផ្សាយអ្វីដែលល្អៗដល់មនុស្សម្នា។</p>
+    </section>
+
+    <section class="card">
+      <h2>ព័ត៌មានផ្ទាល់ខ្លួន</h2>
+      <dl>
+        <dt>ឈ្មោះ</dt><dd>សុន សុខនី</dd>
+        <dt>អាយុ</dt><dd>២២ ឆ្នាំ</dd>
+        <dt>ឋានៈ</dt><dd>ព្រះសង្ឃ</dd>
+        <dt>គ្រួសារ</dt><dd>កូនច្បង មានបងប្អូន ៣ នាក់</dd>
+        <dt>ទីលំនៅ</dt><dd>ក្រុងបាត់ដំបង ខេត្តបាត់ដំបង</dd>
+      </dl>
+    </section>
+
+    <section class="card">
+      <h2>ជំនាញ</h2>
+      <ul class="chips">
+        <li>ព័ត៌មានវិទ្យា (IT)</li>
+        <li>កុំព្យូទ័រ</li>
+        <li>បច្ចេកវិទ្យា</li>
+        <li>ការរៀនសូត្រខ្លួនឯង</li>
+      </ul>
+    </section>
+
+    <section class="card wide">
+      <h2>ប្រវត្តិរូបសង្ខេប (CV)</h2>
+      <ul class="tl">
+        <li><b>សិក្សាជំនាញព័ត៌មានវិទ្យា</b><span>បច្ចុប្បន្ន ។ ក្រុងបាត់ដំបង</span></li>
+        <li><b>បួសជាព្រះសង្ឃ</b><span>បច្ចុប្បន្ន ។ ខេត្តបាត់ដំបង</span></li>
+        <li><b>កូនច្បងក្នុងគ្រួសារ</b><span>មានបងប្អូនបីនាក់</span></li>
+      </ul>
+    </section>
+  </div>
+
+  <footer>© ២០២៦ សុន សុខនី</footer>
+</main>
+<script>
+(function(){
+  var s=document.getElementById('spark'); if(!s) return;
+  for(var i=0;i<14;i++){
+    var d=document.createElement('i');
+    d.style.left=(8+Math.random()*88)+'%';
+    d.style.animationDelay=(Math.random()*7)+'s';
+    d.style.animationDuration=(5+Math.random()*4)+'s';
+    s.appendChild(d);
+  }
+})();
+</script>
+</body>
+</html>
